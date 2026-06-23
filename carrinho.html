@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Carrinho | E-Gamers</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">E-<span>Gamers</span></a>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html" class="active">Carrinho (<span id="cartCount">0</span>)</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>Seu Carrinho de Compras</h2>
+        
+        <div class="cart-container">
+           
+            <ul id="cartItemsList" class="cart-list"></ul>
+            
+            <div class="cart-summary">
+                <h3>Resumo do Pedido</h3>
+                <p>Total: <span id="cartTotal">R$ 0,00</span></p>
+                <button class="btn" id="btnFinalizar" style="margin-top: 15px; width: 100%;">Finalizar Compra</button>
+                <button class="btn" id="btnLimpar" style="background-color: #e74c3c; margin-top: 10px; width: 100%;">Limpar Carrinho</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 E-Gamers Store. Atividade Acadêmica MAPA.</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

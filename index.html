@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Gamers | Loja de Jogos Digitais</title>
+    <meta name="description" content="Compre os melhores jogos digitais e mobile. Entrega rápida e garantida.">
+    <meta name="keywords" content="jogos, games, pc, mobile, comprar jogos">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">E-<span>Gamers</span></a>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html">Carrinho (<span id="cartCount">0</span>)</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Os Melhores Jogos Estão Aqui</h1>
+            <p>Explore nosso catálogo e comece a jogar agora mesmo.</p>
+        </section>
+
+        <h2 class="section-title">Destaques da Semana</h2>
+       
+        <section class="products-grid">
+            <div class="product-card">
+                <h3>Subnautica</h3>
+                <p class="category">PC / Sobrevivência</p>
+                <p class="price">R$ 59,90</p>
+                <button class="btn btn-add" data-id="1" data-name="Subnautica" data-price="59.90">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product-card">
+                <h3>Minecraft</h3>
+                <p class="category">PC / Mobile</p>
+                <p class="price">R$ 99,00</p>
+                <button class="btn btn-add" data-id="2" data-name="Minecraft" data-price="99.00">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="product-card">
+                <h3>Roblox Card (1000 Robux)</h3>
+                <p class="category">Moeda Virtual</p>
+                <p class="price">R$ 55,00</p>
+                <button class="btn btn-add" data-id="3" data-name="Roblox Card" data-price="55.00">Adicionar ao Carrinho</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 E-Gamers Store. Atividade Acadêmica MAPA.</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>

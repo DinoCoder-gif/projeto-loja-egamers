@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Gamers | Finalizar Pedido</title>
+    <meta name="description" content="Finalize seu pedido e receba seus jogos digitais por e-mail instantaneamente.">
+    <meta name="keywords" content="checkout, finalizar compra, jogos digitais">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">E-<span>Gamers</span></a>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="carrinho.html">Carrinho (<span id="cartCount">0</span>)</a></li>
+                <li><a href="contato.html" class="active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="checkout-section" style="max-width: 600px; margin: 0 auto; background: #202024; padding: 30px; border-radius: 8px;">
+            <h2 class="section-title">Dados de Entrega do Jogo</h2>
+            <p style="margin-bottom: 20px; color: #7c7c8a;">Os códigos de ativação serão enviados para o e-mail informado abaixo.</p>
+            
+            <form id="formContato" novalidate>
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: Eduardo Scremin" style="background: #121214; color: #fff; border: 1px solid #29292e; width: 100%; padding: 10px; border-radius: 4px;">
+                    <span class="error-msg" id="erroNome" style="color: #e74c3c; font-size: 14px; display: none; margin-top: 5px;">O nome deve ter pelo menos 3 caracteres.</span>
+                </div>
+                
+                <div class="form-group" style="margin-top: 15px;">
+                    <label for="email">E-mail para Envio:</label>
+                    <input type="email" id="email" name="email" placeholder="seu.email@dominio.com" style="background: #121214; color: #fff; border: 1px solid #29292e; width: 100%; padding: 10px; border-radius: 4px;">
+                    <span class="error-msg" id="erroEmail" style="color: #e74c3c; font-size: 14px; display: none; margin-top: 5px;">Insira um e-mail válido contendo '@' e um domínio.</span>
+                </div>
+                
+                <div class="form-group" style="margin-top: 15px;">
+                    <label for="mensagem">Observações do Pedido (Opcional):</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Alguma instrução adicional?" style="background: #121214; color: #fff; border: 1px solid #29292e; width: 100%; padding: 10px; border-radius: 4px; resize: none;"></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="margin-top: 20px;">Confirmar e Finalizar Compra</button>
+            </form>
+            
+            <div id="sucessoMsg" style="display:none; color: #2ecc71; margin-top: 20px; font-weight: bold; text-align: center;">
+                ✓ Pedido Processado! Suas chaves digitais foram enviadas para o seu e-mail.
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 E-Gamers Store. Atividade Acadêmica MAPA.</p>
+    </footer>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
